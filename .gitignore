@@ -1,0 +1,29 @@
+# Keil build artifacts
+*.o
+*.d
+*.crf
+*.axf
+*.htm
+*.dep
+*.lst
+*.sct
+*.lnp
+*.build_log.htm
+
+# Keil output directories
+Objects/
+Listings/
+DebugConfig/
+
+# Keil user-specific files
+*.uvguix.*
+*.uvoptx
+
+# Hex and map files (optional, uncomment if you don't want them)
+# *.hex
+# *.map
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
